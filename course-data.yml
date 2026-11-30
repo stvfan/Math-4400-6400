@@ -461,7 +461,7 @@ assignments:
     - number: "Homework 4"
       title: "Primes and arithmetic functions"
       due: "Nov. 30, 12 p.m."
-      status: "Assigned"
+      status: "Closed"
       status_style: "due"
       note: ""
       href: "assignments/problem-set-04.qmd"
