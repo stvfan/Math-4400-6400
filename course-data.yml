@@ -56,7 +56,7 @@ lectures:
     meeting: "Lecture 38"
     title: "Final Review"
     summary: >-
-    topics: ['unique factorization in $\mathbb{Z}$', "quadratic residues and quadratic reciprocity", 'the quadratic ring $\mathbb{Z}[\sqrt{d}]$', "primes and arithmetic functions"]
+    topics: ['unique factorization in $\mathbb{Z}$', "Euler's theorem, quadratic residues, and quadratic reciprocity", 'the quadratic ring $\mathbb{Z}[\sqrt{d}]$', "primes and arithmetic functions"]
     links:
       - label: "Problems"
         href: "practice/Final_Practice.pdf"
