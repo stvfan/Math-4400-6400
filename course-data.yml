@@ -43,6 +43,23 @@ textbook:
 # Keep newest lectures first. Add one entry after each class meeting.
 # Attach the corresponding lecture notes using the links list.
 lectures:
+  - date: "December 7"
+    meeting: "Final Exam"
+    title: "Final Exam"
+    summary: >-
+    topics: []
+    links:
+      - label: ""
+        href: ""
+        
+  - date: "November 30"
+    meeting: "Lecture 38"
+    title: "Final Review"
+    summary: >-
+    topics: ['unique factorization in $\mathbb{Z}$', "quadratic residues and quadratic reciprocity", 'the quadratic ring $\mathbb{Z}[\sqrt{d}]', "primes and arithmetic functions"]
+    links:
+      - label: "Problems"
+        href: "practice/Final_Practice.pdf"
 
   - date: "November 20"
     meeting: "Lecture 37"
