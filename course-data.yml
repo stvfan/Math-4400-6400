@@ -494,6 +494,8 @@ exams:
       date: "December 7"
       time: "12:00 p.m.–2:00 p.m."
       location: "Boyd 302"
+      solutions_href: "exams/final_solutions.pdf"
+      solutions_label: "View solutions"
       note: "Cumulative"
       
 grading:
