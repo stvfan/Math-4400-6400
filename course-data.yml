@@ -494,9 +494,9 @@ exams:
       date: "December 7"
       time: "12:00 p.m.–2:30 p.m."
       location: "Boyd 302"
+      note: "Cumulative"
       solutions_href: "exams/final_solutions.pdf"
       solutions_label: "View solutions"
-      note: "Cumulative"
       
 grading:
   intro: "Final grades will be calculated from the following weighted components."
